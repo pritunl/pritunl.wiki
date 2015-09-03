@@ -77,6 +77,15 @@ Show verbose output for the server. This should not be enabled on a production s
 ##### Replication Count
 Available only with Enterprise subscription. The number of hosts that the server will run on. If there is not enough hosts online to satisfy the replication count the server will still run on the available hosts and be in the online state.
 
+##### Network Mode
+Available only with Enterprise subscription. The network mode the vpn server will use. Tunnel is the default which uses tun adapters, bridged uses tap adapters. When bridged mode is used the server network must match the local network of a network interface on the host.
+
+##### Network Start
+Shown when Network Mode is set to Bridged. The starting address for vpn clients, the address range must be in the vpn servers network and should not be in use by any other devices on the network.
+
+##### Network End
+Shown when Network Mode is set to Bridged. The ending address for vpn clients, the address range must be in the vpn servers network and should not be in use by any other devices on the network.
+
 ## Debugging
 
 Enabling debugging output will show more detailed information when the server runs, the server id can be shown by holding shift or ctrl and clicking the blue "Server" label.
