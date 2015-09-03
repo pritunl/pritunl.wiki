@@ -9,6 +9,7 @@
 
 ### Topics
 
+* [Securing Pritunl](https://github.com/pritunl/pritunl/wiki/Securing-Pritunl)
 * [Enterprise Subscription](https://github.com/pritunl/pritunl/wiki/Enterprise-Subscription)
 * [Logs and Debugging](https://github.com/pritunl/pritunl/wiki/Logs-and-Debugging)
 * [Large Deployments and Limits](https://github.com/pritunl/pritunl/wiki/Large-Deployments-and-Limits)
