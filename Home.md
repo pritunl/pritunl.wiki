@@ -25,3 +25,4 @@
 * [Secure access to a private network](https://medium.com/pritunl-tutorials/pritunl-tutorial-3b55c75623fa)
 * [Single sign on with Google Apps](https://medium.com/pritunl-tutorials/pritunl-tutorial-41d4f67d491a)
 * [Amazon AWS VPC site-to-site vpn](https://medium.com/pritunl-tutorials/pritunl-advanced-tutorial-2be5cc57dff8)
+* [Connecting to Pritunl on a Chromebook](https://medium.com/pritunl-tutorials/pritunl-tutorial-6618339e794f)
