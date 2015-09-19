@@ -12,13 +12,9 @@ Avoid using software firewalls that exists on the same server as your Pritunl se
 
 The vpn keys should never be emailed or transferred from a computer. Always download the keys directly from the Pritunl server using temporary key links or single sign-on.
 
-#### Use single sign-on with Google Apps
+#### Use single sign-on with Duo
 
-Single sign-on with Google Apps is the easiest and most secure way to provide keys to users. This will avoid potential security issues with emailing or sending temporary key links.
-
-#### Use two-step authentication
-
-Two-step authentication with the Google Authenticator app can provide an additional layer of security in the event that a key is compromised. Avoid emailing the two-step authenticator setup code, the QR code should be scanned directly from the temporary key link page or from the key view page with single sign-on.
+Single sign-on with Duo is the easiest and most secure way to authenticate users by requiring users to permit key downloads and vpn connections with the Duo mobile app. This will avoid potential security issues with emailing or sending temporary key links and will also provide an additional layer of security in the event that a key is compromised.
 
 #### Use secure encryption
 
