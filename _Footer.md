@@ -1,1 +1,1 @@
-![Pritunl](https://raw.githubusercontent.com/pritunl/pritunl-artwork/master/logos/logo_full2.png)
+![Pritunl](https://raw.githubusercontent.com/pritunl/pritunl-artwork/master/logos/logo_full2_github.png)
