@@ -62,6 +62,15 @@ The interval in seconds that pings will be sent between the server and client to
 ##### Ping Timeout
 The time in seconds that must pass without a ping from a client before the client is disconnected. When this setting is changed users must download their OpenVPN configuration file again. Pritunl clients will automatically update.
 
+##### User Link Ping Interval
+The time in seconds between pings that will be sent to redundant network links. Used to determine when a redundant network link has failed at which point the link will be switched to an available failover.
+
+##### User Link Ping Timeout
+The timeout in seconds for a redundant network link. When exceeded the network link will switch to an available failover.
+
+##### Max Clients
+The maximum number of clients that can connect to a server on a Pritunl host. If multiple hosts are used the limit will apply separately to each host.
+
 ##### Bind Address
 The interface address that the vpn server will bind to. By default the vpn server will bind to all interfaces.
 
@@ -76,6 +85,9 @@ Allow client-to-client communication.
 
 ##### Enable Debugging Output
 Show verbose output for the server. This should not be enabled on a production server.
+
+##### Enable VPN Client DNS Mapping
+Map the vpn clients ip address to the .vpn domain such as example_user.example_org.vpn. A [custom dns server](https://github.com/pritunl/pritunl-dns) is run to support this feature. Clients should all use the vpn server address as the primary dns server, this will be the first host on the vpn network such as 192.168.100.1.
 
 ##### Replication Count
 Available only with Enterprise subscription. The number of hosts that the server will run on. If there is not enough hosts online to satisfy the replication count the server will still run on the available hosts and be in the online state.
