@@ -45,8 +45,8 @@ Only available with Local Traffic Only server mode. List of networks to route to
 ##### Enable Two-Step Authentication
 Require clients to use Google Authenticator. After enabling a button will appear next to users that will display a barcode and code for use with Google Authenticator. The code will also appear on the key view page. The two-step code should be entered as the password when using an OpenVPN client, the username field can be any value or empty. When this setting is changed users must download their OpenVPN configuration file again. Pritunl clients will automatically update.
 
-##### Allow Multiple Devices
-Allow users to use their key on multiple devices and connect at the same time. Additional clients from one user will be given a random IP address when connecting.
+##### Enable IPv6
+Enables IPv6 support, requires an IPv6 interface with an IPv6 address. The client IPv6 addresses will be derived from the IPv4 address. The algorithm used to derive an IPv6 address from an IPv4 address can be found in the [network utils](https://github.com/pritunl/pritunl/blob/master/pritunl/utils/network.py).
 
 ## Advanced Settings
 
@@ -67,6 +67,9 @@ The interface address that the vpn server will bind to. By default the vpn serve
 
 ##### DNS Search Domain
 The dns search domain that will be pushed to clients.
+
+##### Allow Multiple Devices
+Allow users to use their key on multiple devices and connect at the same time. Additional clients from one user will be given a random IP address when connecting.
 
 ##### Inter-Client Communication
 Allow client-to-client communication.
