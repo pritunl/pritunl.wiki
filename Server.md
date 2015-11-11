@@ -89,6 +89,9 @@ Show verbose output for the server. This should not be enabled on a production s
 ##### Enable VPN Client DNS Mapping
 Map the vpn clients ip address to the .vpn domain such as example_user.example_org.vpn. A [custom dns server](https://github.com/pritunl/pritunl-dns) is run to support this feature. Clients should all use the vpn server address as the primary dns server, this will be the first host on the vpn network such as 192.168.100.1.
 
+##### Routed IPv6 Firewall
+When IPv6 with a routed subnet is used NAT will not be used and therefor the protections provided by NAT will also not be available. To replicate this protection stateful iptables rules are automatically added to allow incoming traffic only from established connections. The only exception made is for ICMP packets which are required for IPv6 to operate correctly.
+
 ##### Replication Count
 Available only with Enterprise subscription. The number of hosts that the server will run on. If there is not enough hosts online to satisfy the replication count the server will still run on the available hosts and be in the online state.
 
