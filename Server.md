@@ -56,6 +56,9 @@ Length of DH parameters, a longer length provides greater encryption for connect
 ##### Encryption Chiper
 Encryption chiper used for encrypting client connections. When this setting is changed users must download their OpenVPN configuration file again. Pritunl clients will automatically update.
 
+##### Hash Algorithm
+Authentication hash algorithm. When this setting is changed users must download their OpenVPN configuration file again. Pritunl clients will automatically update.
+
 ##### Ping Interval
 The interval in seconds that pings will be sent between the server and client to verify client is still connected. When this setting is changed users must download their OpenVPN configuration file again. Pritunl clients will automatically update.
 
