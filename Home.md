@@ -2,6 +2,7 @@
 
 ### Sections
 
+* [Configuration](https://github.com/pritunl/pritunl/wiki/Configuration)
 * [Organization](https://github.com/pritunl/pritunl/wiki/Organization)
 * [User](https://github.com/pritunl/pritunl/wiki/User)
 * [Server](https://github.com/pritunl/pritunl/wiki/Server)
