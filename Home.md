@@ -21,7 +21,7 @@
 * [AWS CloudFormation](https://github.com/pritunl/pritunl/wiki/AWS-CloudFormation)
 * [Custom Server SSL Certificate](https://github.com/pritunl/pritunl/wiki/Custom-Server-SSL-Certificate)
 * [Chromebook](https://github.com/pritunl/pritunl/wiki/Chromebook)
-* [Stress Testing Pritunl](https://github.com/pritunl/pritunl/tree/master/tools/stress_testing)
+* [Stress Testing](https://github.com/pritunl/pritunl/tree/master/tools/stress_testing)
 
 ### Tutorials
 
