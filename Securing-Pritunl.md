@@ -27,3 +27,7 @@ Join the mailing list using the link on the homepage and follow Pritunl on Twitt
 #### Block all public access to your networks
 
 All ports for ssh, internal tools and any other internal services on your network should be blocked at the firewall. These services should always be accessed using the vpn connection.
+
+#### Always use a password on the MongoDB server
+
+It is important to consider that with most configurations the vpn users will have NAT'd access to the same network that contains the MongoDB server for Pritunl. If you are running an Enterprise cluster with a separate MongoDB database and the vpn users are given access to that same network the users will have access to the MongoDB database. Often it is the intention to give the vpn users access to all the servers on the local network but if it isn't necessary for the users to access the Pritunl MongoDB database adding a password will prevent an unnecessary risk.
