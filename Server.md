@@ -22,7 +22,6 @@ The subnet that will be used for vpn clients. Currently the only subnet masks su
 * 192.168.0.0/16
 * 198.18.0.0/16
 * 198.19.0.0/16
-* 50.203.0.0/16 (Reserved in public space)
 
 ##### DNS Server
 The dns server that will be pushed to connecting clients.
