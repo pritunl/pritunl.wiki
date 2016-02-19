@@ -20,6 +20,7 @@
 * [Pooling Users and DH Parameters](https://github.com/pritunl/pritunl/wiki/Pooling-Users-and-DH-Parameters)
 * [AWS CloudFormation](https://github.com/pritunl/pritunl/wiki/AWS-CloudFormation)
 * [Custom Server SSL Certificate](https://github.com/pritunl/pritunl/wiki/Custom-Server-SSL-Certificate)
+* [Backup](https://github.com/pritunl/pritunl/wiki/Backup)
 * [Chromebook](https://github.com/pritunl/pritunl/wiki/Chromebook)
 * [Stress Testing](https://github.com/pritunl/pritunl/tree/master/tools/stress_testing)
 
