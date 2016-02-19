@@ -23,6 +23,7 @@
 * [Backup](https://github.com/pritunl/pritunl/wiki/Backup)
 * [Chromebook](https://github.com/pritunl/pritunl/wiki/Chromebook)
 * [Stress Testing](https://github.com/pritunl/pritunl/tree/master/tools/stress_testing)
+* [Routing VPN Subnet Without NAT](https://github.com/pritunl/pritunl/wiki/Routing-VPN-Subnet-Without-NAT)
 
 ### Tutorials
 
